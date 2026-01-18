@@ -1,0 +1,7 @@
+{
+  "name": "Devix Auto-Calling Agent",
+  "description": "An AI-powered outbound calling assistant for Devix Solution that interacts with leads in natural Hindi and English to qualify them for courses and demo visits.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
